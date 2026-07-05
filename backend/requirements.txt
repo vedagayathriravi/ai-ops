@@ -1,0 +1,19 @@
+# Runtime dependencies for the API and PostgreSQL persistence layer.
+alembic>=1.13,<2.0
+fastapi>=0.115,<1.0
+faiss-cpu>=1.9,<2.0
+filelock>=3.16,<4.0
+langchain>=1.1,<2.0
+langchain-community>=0.4,<1.0
+langchain-openai>=1.0,<2.0
+langchain-text-splitters>=1.0,<2.0
+pandas>=2.2,<3.0
+psycopg[binary]>=3.2,<4.0
+pydantic>=2.7,<3.0
+pypdf>=5.0,<7.0
+python-multipart>=0.0.18,<1.0
+python-dotenv>=1.0,<2.0
+scikit-learn>=1.5,<2.0
+SQLAlchemy>=2.0,<3.0
+sqlglot>=26.0,<30.0
+uvicorn[standard]>=0.30,<1.0

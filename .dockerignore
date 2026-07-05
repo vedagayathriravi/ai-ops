@@ -1,0 +1,14 @@
+# Keep local secrets, data, caches, and VCS metadata out of image contexts.
+.git
+.github
+.env
+**/.env
+.venv
+venv
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+backend/data
+htmlcov
+.coverage
+.DS_Store
